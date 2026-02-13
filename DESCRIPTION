@@ -1,0 +1,15 @@
+Package: Rutils
+Type: Package
+Title: Collection of R language utilities, such as functions, classes, snippets, etc
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Andrew", "Sparkes",
+      email = "verdande2@gmail.com",
+      role = c("aut", "cre")
+    )
+  )
+Description: Contains various utilities, grouped by main focus in each .R file
+License: MIT license
+Encoding: UTF-8
+LazyData: true
