@@ -10,19 +10,31 @@
 #   Check Package:             'Ctrl + Shift + E'
 #   Test Package:              'Ctrl + Shift + T'
 
+#' Title
+#'
+#' @param graph an `igraph` object to summarize
+#'
+#' @returns Nothing returned, only printed output is generated
+#' @export
+#'
+#' @examples
+#' packages.install("igraph")
+#' library(igraph)
+#' g <- igraph::make_ring(5)
+#' summarize_igraph(g)
 summarize_igraph <- function(graph) {
   print(graph)
   print()
 
   print("--- Graph Attributes ------")
-  print(graph_attr(graph))
+  print(igraph::graph_attr(graph))
   print()
 
   print("--- Vertex Attributes ------")
-  print(vertex_attr(graph))
+  print(igraph::vertex_attr(graph))
   print()
 
   print("--- Edge Attributes ------")
-  print(edge_attr(graph))
+  print(igraph::edge_attr(graph))
   print()
 }
